@@ -1,0 +1,18 @@
+{
+  "name": "I Miei Server",
+  "items": [
+    {
+      "label": "Primo Server",
+      "action": "link:https://atodo.fun",
+      "type": "button",
+      "icon": "msx.benzac.de"
+    },
+    {
+      "label": "Secondo Server",
+      "action": "link:https://lampa.mx",
+      "type": "button",
+      "icon": "msx.benzac.de"
+    }
+  ]
+}
+
